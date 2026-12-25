@@ -54,7 +54,8 @@
 
 .about-copy {
   min-width: 0;
-  max-width: 850px;
+  width: 100%;
+  max-width: 1050px;
   text-align: center;
 }
 
