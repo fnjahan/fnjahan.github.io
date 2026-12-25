@@ -5,6 +5,30 @@ const Experience = () => {
   const experiences = [
     {
       type: 'work',
+      title: 'Automation Developer Intern',
+      company: 'Electra Health',
+      period: 'October 2025 – December 2026',
+      responsibilities: [
+        'Shipped a JavaScript browser automation tool to digitize and streamline insurance claims billing for a live clinic',
+        'Automated the processing of approximately 300 insurance claims per week, saving staff approximately 10 hours of manual billing weekly',
+        'Implemented duplicate-claim prevention and human-in-the-loop controls to keep billing errors out of submissions',
+      ],
+      color: 'var(--lofi-peach)',
+    },
+    {
+      type: 'work',
+      title: 'AI and Robotics Mentor',
+      company: 'K2I Academy, Lassonde School of Engineering',
+      period: 'May 2026 – August 2026',
+      responsibilities: [
+        'Delivered technical workshops in computational thinking, robotics, 3D modeling, and applied AI to 100+ students',
+        'Designed and led 20 hands-on projects applying sensors and AI to address faculty-assigned space research questions',
+        'Guided a 6-student cohort through prototyping and benchmarking, culminating in a final research capstone',
+      ],
+      color: 'var(--lofi-pink)',
+    },
+    {
+      type: 'work',
       title: 'Research and Innovation Co-op',
       company: 'Peel Regional Police',
       period: 'January 2026 – April 2026',

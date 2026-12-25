@@ -1,18 +1,7 @@
-import { useRef } from 'react'
 import { FaBrain, FaChartLine, FaMicroscope, FaRobot } from 'react-icons/fa'
-import aboutMeVideo from './AboutMeVideo.mp4'
 import './About.css'
 
 const About = () => {
-  const videoPrimedRef = useRef(false)
-
-  const primeFirstFrame = (e) => {
-    const v = e.currentTarget
-    if (videoPrimedRef.current || v.readyState < HTMLMediaElement.HAVE_CURRENT_DATA) return
-    videoPrimedRef.current = true
-    // Tiny seek so the browser decodes and paints a frame (metadata-only preload stays blank)
-    if (v.currentTime < 0.01) v.currentTime = 0.001
-  }
   const skills = [
     { icon: <FaBrain />, name: 'Artificial Intelligence', color: 'var(--lofi-purple)' },
     { icon: <FaChartLine />, name: 'Machine Learning', color: 'var(--lofi-pink)' },
@@ -30,21 +19,6 @@ const About = () => {
         
         <div className="about-content">
           <div className="about-split">
-            <div className="about-video-column">
-              <div className="about-video-frame">
-                <video
-                  className="about-video"
-                  src={`${aboutMeVideo}#t=0.001`}
-                  controls
-                  playsInline
-                  preload="auto"
-                  onLoadedData={primeFirstFrame}
-                  onCanPlay={primeFirstFrame}
-                >
-                  Your browser does not support the video tag.
-                </video>
-              </div>
-            </div>
             <div className="about-copy">
               <p>
                 I&apos;m a third-year Computer Science student at York University with a strong passion
